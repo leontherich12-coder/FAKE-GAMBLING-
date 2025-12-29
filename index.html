@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neon Arcade — Fake Casino Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <h1>Neon Arcade</h1>
+        <span class="tag">Provably Fair (Demo Mode)</span>
+      </div>
+      <div class="controls">
+        <div class="balance" id="balance">Coins: 0</div>
+        <button id="dailyBtn" class="btn">Daily +500</button>
+        <button id="resetBtn" class="btn danger">Reset</button>
+        <button id="soundToggle" class="btn">Sound: On</button>
+      </div>
+    </header>
+
+    <main class="main">
+      <aside class="sidebar">
+        <nav>
+          <button class="game-btn active" data-game="mine">Mine Gamble</button>
+          <button class="game-btn" data-game="dice">Dice Roll</button>
+          <button class="game-btn" data-game="plinko">Plinko</button>
+          <button class="game-btn" data-game="coinflip">Coin Flip</button>
+          <button class="game-btn" data-game="crash">Crash</button>
+          <button class="game-btn" data-game="roulette">Roulette</button>
+          <button class="game-btn" data-game="leaderboard">Leaderboard</button>
+        </nav>
+
+        <div class="bet-controls">
+          <label>Bet</label>
+          <input id="betInput" type="number" min="1" step="1" value="100" />
+          <div class="bet-presets">
+            <button class="preset" data-value="10">10</button>
+            <button class="preset" data-value="100">100</button>
+            <button class="preset" data-value="1000">1k</button>
+            <button class="preset" data-value="all">All</button>
+          </div>
+        </div>
+
+        <div class="disclaimer">
+          <strong>Disclaimer</strong>
+          <p>This website uses virtual currency only. No real money or rewards involved.</p>
+        </div>
+      </aside>
+
+      <section class="content" id="gameArea">
+        <!-- Game content injected here -->
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div>© Neon Arcade — Demo</div>
+    </footer>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
